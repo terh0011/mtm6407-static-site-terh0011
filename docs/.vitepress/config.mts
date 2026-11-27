@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 // GitHub Pages serves the site from /<repo-name>/.
 // If your GitHub username is different, change it here.
-const repo = 'mtm6407-static-site-skybird-droid'
+const repo = 'mtm6407-static-site-terh0011'
 
 export default defineConfig({
   base: `/${repo}/`,
